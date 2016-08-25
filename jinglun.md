@@ -1,0 +1,6 @@
+[[net_command]]
+[[input test commond]]
+[[uuid]]
+[[m201]]
+[[gre]]
+[[hx3]]

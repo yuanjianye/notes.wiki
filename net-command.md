@@ -1,6 +1,6 @@
 [netnamespace]
 ip netns add test_ns                                #新建一个叫test_ns的netns
-ip link set eth0 netns test_ns                            #把eth0网卡划入到test_ns
+ip link set eth0 netns test_ns                      #把eth0网卡划入到test_ns
 ip netns exec test_ns my_process                    #在test_ns中启动my_process
 
 [virtual eth]

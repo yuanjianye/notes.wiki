@@ -4,3 +4,4 @@ yuanjianye's wiki
 - [[blog]]
 - [[todolist]]
 - [[scrapy]]
+- [[jinglun]]
